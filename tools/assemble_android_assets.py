@@ -111,11 +111,12 @@ def main() -> None:
     destination = ROOT / "app" / "src" / "main" / "assets" / "www"
     destination.mkdir(parents=True, exist_ok=True)
 
-    for name in ("index.html", "styles.css", "manifest.json", "sw.js"):
+    for name in ("index.html", "styles.css", "manifest.json", "sw.js", "curriculum.js", "curriculum.css"):
         shutil.copy2(ROOT / name, destination / name)
     icon_destination = destination / "icons"
     icon_destination.mkdir(exist_ok=True)
     shutil.copy2(ROOT / "icons" / "icon.svg", icon_destination / "icon.svg")
+    shutil.copy2(ROOT / "icons" / "icon.webp", icon_destination / "icon.webp")
     (destination / "app.js").write_text(source, encoding="utf-8")
 
     print(f"Prepared Android assets: {len(source):,} characters; FNV-1a {fnv1a(source):08x}")
