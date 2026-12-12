@@ -20,7 +20,8 @@ An installable Android APK for the Algerian Baccalaureate, designed around the *
 - **Task management:** subject, chapter, Learn / Recall / Practice / Review type, priority, target date and estimated duration.
 - **Spaced revision:** completing a Learn task can schedule reviews at +1, +3, +7, +14 and +30 days. This can be disabled in Settings.
 - **Focus timer:** 25, 50, 60 and 90-minute countdowns, a five-minute break, stopwatch, pause/resume and linked study tasks.
-- **Chapter tracking:** Understand, Recall, Practice and Exam Ready stages.
+- **BAC syllabus and progression:** a bundled 3AS Technique Mathématique – Génie civil syllabus in English, French and Arabic. Students can tick individual courses, chapters or whole subjects; chapter, subject and overall completion percentages update immediately. Progress is saved locally on the device.
+- **Chapter mastery:** Understand, Recall, Practice and Exam Ready stages.
 - **Mistake notebook:** record a mistake and its correction.
 - **BAC countdown**, JSON backup and restore.
 - **Local-first storage:** study data is stored on the device by Android WebView.
@@ -52,11 +53,11 @@ The asset assembler verifies the encoded bundle length and checksum before writi
 
 ## Data and privacy
 
-Tasks, focus sessions, chapters, mistakes, planner selections and preferences are stored locally by Android WebView on that device. Use **Settings → Export backup** regularly. Export the JSON file before changing phones and import it on the new device. There is no cloud synchronization.
+Tasks, focus sessions, syllabus checkmarks, chapters, mistakes, planner selections and preferences are stored locally by Android WebView on that device. Use **Settings → Export backup** regularly. Export the JSON file before changing phones and import it on the new device. There is no cloud synchronization.
 
 ## First-release notes
 
 - The exam date must be set by the student; the countdown is not pre-filled with an unverified date.
-- Chapter lists are student-configurable and should be populated against the official programme for the student's exact exam session.
+- The bundled syllabus is structured from the Algerian 3AS progressions located for 2018–2023. Confirm any 2026–2027 amendments and the lycée's teaching sequence with the subject teachers; the app does not claim that older progression documents are a newly issued 2026–2027 circular.
 - Focus time, completed tasks and chapter mastery are separate indicators; time alone is not presented as proof of learning.
 - The interface has been checked with browser-based layout tests and the APK build pipeline. It still needs a real-device installation test on the target phone.
