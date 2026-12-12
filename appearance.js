@@ -115,6 +115,12 @@
     root.setAttribute("data-ui-font", prefs.font);
     root.setAttribute("data-ui-spacing", prefs.spacing);
     root.setAttribute("data-ui-motion", prefs.reducedMotion ? "reduced" : "normal");
+    var systemBackground = dark ? "#101013" : "#f4f5f8";
+    var themeMeta = document.querySelector('meta[name="theme-color"]');
+    if (themeMeta) themeMeta.setAttribute("content", systemBackground);
+    if (window.SalimNative && typeof window.SalimNative.setSystemBars === "function") {
+      window.SalimNative.setSystemBars(systemBackground, !dark);
+    }
     applyAccent();
   }
   function escapeText(value) {
