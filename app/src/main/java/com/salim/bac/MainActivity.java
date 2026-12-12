@@ -69,9 +69,7 @@ public final class MainActivity extends Activity {
         });
 
         setContentView(webView);
-        if (android.os.Build.VERSION.SDK_INT >= 19) {
-            WebView.setWebContentsDebuggingEnabled(BuildConfig.DEBUG);
-        }
+        WebView.setWebContentsDebuggingEnabled(false);
     }
 
     @Override
