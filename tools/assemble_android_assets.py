@@ -51,6 +51,23 @@ def main() -> None:
         'task?.priority': '(task && task.priority)',
         'task?.estimate': '(task && task.estimate)',
         'event.target.files?.[0]': '(event.target.files && event.target.files[0])',
+        'W[k]?.[["en","fr","ar"].indexOf(L)]': '(W[k] ? W[k][["en","fr","ar"].indexOf(L)] : undefined)',
+        'String(x??"")': 'String(x == null ? "" : x)',
+        'old.timer?.status': '(old.timer && old.timer.status)',
+        'old.timer?.started': '(old.timer && old.timer.started)',
+        'old.timer?.elapsed': '(old.timer && old.timer.elapsed)',
+        'x.doneAt?.slice(0,10)': '(x.doneAt ? x.doneAt.slice(0,10) : undefined)',
+        'tr(x.subject)?.slice(0,2)': '(tr(x.subject) ? tr(x.subject).slice(0,2) : "")',
+        'x?.id': '(x && x.id)',
+        'x?.title': '(x && x.title)',
+        'x?.subject': '(x && x.subject)',
+        'x?.chapter': '(x && x.chapter)',
+        'x?.kind': '(x && x.kind)',
+        'x?.priority': '(x && x.priority)',
+        'x?.date': '(x && x.date)',
+        'x?.estimate': '(x && x.estimate)',
+        'task?.subject': '(task && task.subject)',
+        'e.target.files?.[0]': '(e.target.files && e.target.files[0])',
     }
     for old, new in compatibility_replacements.items():
         source = source.replace(old, new)
