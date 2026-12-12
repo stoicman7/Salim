@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import base64
 import hashlib
+import re
 import zlib
 from pathlib import Path
 import shutil
@@ -34,7 +35,29 @@ def main() -> None:
     compressed = base64.b64decode(encoded, validate=True)
     source = zlib.decompress(compressed).decode("utf-8")
     if fnv1a(encoded) != EXPECTED_FNV1A:
-        raise SystemExit("The decoded application bundle failed its integrity check.")
+        raise SystemExit("The encoded application bundle failed its integrity check.")
+
+    # Android 8.1 devices may ship older System WebView engines. Remove the
+    # ES2020 optional/nullish operators while preserving the original logic.
+    compatibility_replacements = {
+        'String(value ?? "")': 'String(value == null ? "" : value)',
+        'getSubject(s.subjectId)?.short': '(getSubject(s.subjectId) ? getSubject(s.subjectId).short : "")',
+        'task?.dueDate': '(task && task.dueDate)',
+        'task?.id': '(task && task.id)',
+        'task?.title': '(task && task.title)',
+        'task?.subjectId': '(task && task.subjectId)',
+        'task?.chapter': '(task && task.chapter)',
+        'task?.kind': '(task && task.kind)',
+        'task?.priority': '(task && task.priority)',
+        'task?.estimate': '(task && task.estimate)',
+        'event.target.files?.[0]': '(event.target.files && event.target.files[0])',
+    }
+    for old, new in compatibility_replacements.items():
+        source = source.replace(old, new)
+
+    remaining = [line.strip() for line in source.splitlines() if "?." in line or "??" in line]
+    if remaining:
+        raise SystemExit("Unsupported optional/nullish JavaScript operators remain: " + " | ".join(remaining))
 
     destination = ROOT / "app" / "src" / "main" / "assets" / "www"
     destination.mkdir(parents=True, exist_ok=True)
