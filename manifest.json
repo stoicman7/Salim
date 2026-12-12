@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Salim — Bac Génie Civil",
+  "short_name": "Salim Bac",
+  "description": "A multilingual offline-first Baccalaureate study companion.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#101013",
+  "theme_color": "#111114",
+  "icons": [
+    { "src": "./icons/icon.webp", "sizes": "256x256", "type": "image/webp", "purpose": "any maskable" }
+  ]
+}
