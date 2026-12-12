@@ -654,7 +654,7 @@
     if (langSelect) langSelect.addEventListener("change", function () {
       localStorage.setItem(LANGUAGE_KEY, langSelect.value);
       setNavLabel();
-      if (active) render();
+      if (active) { var current = document.getElementById("current-section"); if (current) current.textContent = t("nav"); render(); }
     });
     setNavLabel();
   }
