@@ -1,5 +1,5 @@
-const CACHE_NAME = "salim-bac-v3";
-const APP_FILES = ["./", "./index.html", "./styles.css", "./app.js", "./app.part1", "./app.part2", "./app.part3", "./app.part4", "./app.part5", "./app.part6", "./manifest.json", "./curriculum.js", "./curriculum.css", "./icons/icon.svg", "./icons/icon.webp"];
+const CACHE_NAME = "salim-bac-v4";
+const APP_FILES = ["./", "./index.html", "./styles.css", "./app.js", "./app.part1", "./app.part2", "./app.part3", "./app.part4", "./app.part5", "./app.part6", "./manifest.json", "./curriculum.js", "./curriculum.css", "./appearance.js", "./appearance.css", "./icons/icon.svg", "./icons/icon.webp"];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_FILES)));
   self.skipWaiting();
