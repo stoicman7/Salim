@@ -111,7 +111,7 @@ def main() -> None:
     destination = ROOT / "app" / "src" / "main" / "assets" / "www"
     destination.mkdir(parents=True, exist_ok=True)
 
-    for name in ("index.html", "styles.css", "manifest.json", "sw.js", "curriculum.js", "curriculum.css"):
+    for name in ("index.html", "styles.css", "manifest.json", "sw.js", "curriculum.js", "curriculum.css", "appearance.js", "appearance.css"):
         shutil.copy2(ROOT / name, destination / name)
     icon_destination = destination / "icons"
     icon_destination.mkdir(exist_ok=True)
