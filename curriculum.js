@@ -319,14 +319,14 @@
         ["Nationalist, revolutionary and committed poetry","La poésie nationaliste, révolutionnaire et engagée","الشعر الوطني والثوري والملتزم"]
       ]),
       C("ar-rhetoric",["Text analysis and rhetoric","L’analyse des textes et la rhétorique","تحليل النصوص والبلاغة"],"",[
-        ["Text types and discourse organisation","أنماط النصوص وبناء الخطاب","أنماط النصوص وبناء الخطاب"],
-        ["Figures of speech and rhetorical devices","الصور البيانية والمحسنات البديعية","الصور البيانية والمحسنات البديعية"],
-        ["Grammatical and stylistic analysis","التحليل النحوي والأسلوبي","التحليل النحوي والأسلوبي"]
+        ["Text types and discourse organisation","Types de textes et organisation du discours","أنماط النصوص وبناء الخطاب"],
+        ["Figures of speech and rhetorical devices","Images, figures de style et procédés rhétoriques","الصور البيانية والمحسنات البديعية"],
+        ["Grammatical and stylistic analysis","Analyse grammaticale et stylistique","التحليل النحوي والأسلوبي"]
       ]),
       C("ar-writing",["Written expression","L’expression écrite","التعبير الكتابي"],"",[
-        ["Summary and synthesis","التلخيص والتركيب","التلخيص والتركيب"],
-        ["Essay planning and paragraph structure","تخطيط المقال وبناء الفقرات","تخطيط المقال وبناء الفقرات"],
-        ["Argumentative written production","إنتاج نص حجاجي","إنتاج نص حجاجي"]
+        ["Summary and synthesis","Résumé et synthèse","التلخيص والتركيب"],
+        ["Essay planning and paragraph structure","Planification de l’essai et structure des paragraphes","تخطيط المقال وبناء الفقرات"],
+        ["Argumentative written production","Production d’un texte argumentatif","إنتاج نص حجاجي"]
       ])
     ]),
     S("french",["French","Français","اللغة الفرنسية"],"FR",[
