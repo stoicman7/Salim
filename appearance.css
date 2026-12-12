@@ -49,6 +49,7 @@ body.appearance-open{overflow:hidden}
 
 /* Lighter planner: keep navigation visible, remove repeated headings and secondary data. */
 html[data-salim-view="planner"] .planner-toolbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:12px;padding:0;background:transparent;border:0;box-shadow:none}
+html[data-salim-view="planner"] #view-root .planner-toolbar{padding:0}
 html[data-salim-view="planner"] .plan-tabs{width:max-content;max-width:100%;padding:4px;gap:3px;background:var(--panel);border:1px solid var(--line);border-radius:11px}
 html[data-salim-view="planner"] .plan-tab{padding:8px 14px;border-radius:8px;font-size:10px}
 html[data-salim-view="planner"] .plan-nav{flex:1;display:flex;justify-content:flex-end;align-items:center;gap:6px;padding:4px 0}
