@@ -16,7 +16,8 @@ An installable Android APK for the Algerian Baccalaureate, designed around the *
 - **Planner:** daily, weekly and monthly views, with date navigation and day-level task counts.
 - **Progress:** matching daily, weekly and monthly summaries; focus duration, active study days, daily average, completed/planned tasks, strongest day, activity bars/calendar and subject/chapter breakdowns.
 - **Work rhythm:** a weekly total and active-day count, plus daily activity bars. Progress is based on sessions actually recorded; the app does not invent study time when the log is empty.
-- **Four selectable themes:** Crimson, Ocean, Forest and Violet. The choice is saved locally.
+- **Full appearance controls:** dark, light or device appearance; eight accent colours plus a custom colour picker; small, standard or large text; relaxed or compact spacing; reduced motion. Choices are saved locally and work offline.
+- **Simplified planner:** compact day/week/month controls, less repeated calendar information and a quick-add task action.
 - **Task management:** subject, chapter, Learn / Recall / Practice / Review type, priority, target date and estimated duration.
 - **Spaced revision:** completing a Learn task can schedule reviews at +1, +3, +7, +14 and +30 days. This can be disabled in Settings.
 - **Focus timer:** 25, 50, 60 and 90-minute countdowns, a five-minute break, stopwatch, pause/resume and linked study tasks.
