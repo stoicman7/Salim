@@ -239,91 +239,91 @@
     S("history",["History","Histoire","التاريخ"],"HIS",[
       C("his-world",["The world after 1945","Le monde après 1945","العالم بعد 1945"],"",[
         ["The emergence of the bipolar world","La formation du monde bipolaire","تشكل العالم ثنائي القطبية"],
-        ["The Cold War and international crises","الحرب الباردة والأزمات الدولية","الحرب الباردة والأزمات الدولية"],
-        ["Peaceful coexistence, détente and the end of the Cold War","التعايش السلمي والانفراج ونهاية الحرب الباردة","التعايش السلمي والانفراج ونهاية الحرب الباردة"]
+        ["The Cold War and international crises","La guerre froide et les crises internationales","الحرب الباردة والأزمات الدولية"],
+        ["Peaceful coexistence, détente and the end of the Cold War","La coexistence pacifique, la détente et la fin de la guerre froide","التعايش السلمي والانفراج ونهاية الحرب الباردة"]
       ]),
-      C("his-algeria",["The Algerian national movement","الحركة الوطنية الجزائرية","الحركة الوطنية الجزائرية"],"",[
-        ["National movement before 1945","الحركة الوطنية قبل 1945","الحركة الوطنية قبل 1945"],
-        ["The events of 8 May 1945","أحداث 8 ماي 1945","أحداث 8 ماي 1945"],
-        ["Political movements and the path to independence","التنظيمات السياسية وطريق الاستقلال","التنظيمات السياسية وطريق الاستقلال"]
+      C("his-algeria",["The Algerian national movement","Le mouvement national algérien","الحركة الوطنية الجزائرية"],"",[
+        ["National movement before 1945","Le mouvement national avant 1945","الحركة الوطنية قبل 1945"],
+        ["The events of 8 May 1945","Les événements du 8 mai 1945","أحداث 8 ماي 1945"],
+        ["Political movements and the path to independence","Les mouvements politiques et la voie vers l’indépendance","التنظيمات السياسية وطريق الاستقلال"]
       ]),
-      C("his-revolution",["The Algerian Revolution 1954–1962","الثورة الجزائرية 1954–1962","الثورة الجزائرية 1954–1962"],"",[
-        ["Causes and outbreak of 1 November 1954","أسباب واندلاع ثورة أول نوفمبر 1954","أسباب واندلاع ثورة أول نوفمبر 1954"],
-        ["Organisation and major stages of the Revolution","تنظيم الثورة ومراحلها الكبرى","تنظيم الثورة ومراحلها الكبرى"],
-        ["Internationalisation of the Algerian cause and negotiations","تدويل القضية الجزائرية والمفاوضات","تدويل القضية الجزائرية والمفاوضات"]
+      C("his-revolution",["The Algerian Revolution 1954–1962","La Révolution algérienne de 1954 à 1962","الثورة الجزائرية 1954–1962"],"",[
+        ["Causes and outbreak of 1 November 1954","Les causes et le déclenchement de la Révolution du 1er novembre 1954","أسباب واندلاع ثورة أول نوفمبر 1954"],
+        ["Organisation and major stages of the Revolution","L’organisation et les grandes étapes de la Révolution","تنظيم الثورة ومراحلها الكبرى"],
+        ["Internationalisation of the Algerian cause and negotiations","L’internationalisation de la cause algérienne et les négociations","تدويل القضية الجزائرية والمفاوضات"]
       ]),
-      C("his-independence",["Independent Algeria","الجزائر المستقلة","الجزائر المستقلة"],"",[
-        ["Independence and restoration of sovereignty","الاستقلال واسترجاع السيادة","الاستقلال واسترجاع السيادة"],
-        ["Building state institutions after 1962","بناء مؤسسات الدولة بعد 1962","بناء مؤسسات الدولة بعد 1962"],
-        ["Political and economic orientations","التوجهات السياسية والاقتصادية","التوجهات السياسية والاقتصادية"]
+      C("his-independence",["Independent Algeria","L’Algérie indépendante","الجزائر المستقلة"],"",[
+        ["Independence and restoration of sovereignty","L’indépendance et le rétablissement de la souveraineté","الاستقلال واسترجاع السيادة"],
+        ["Building state institutions after 1962","La construction des institutions de l’État après 1962","بناء مؤسسات الدولة بعد 1962"],
+        ["Political and economic orientations","Les orientations politiques et économiques","التوجهات السياسية والاقتصادية"]
       ]),
-      C("his-thirdworld",["The Third World and decolonisation","العالم الثالث وتصفية الاستعمار","العالم الثالث وتصفية الاستعمار"],"",[
-        ["Decolonisation movements","حركات التحرر وتصفية الاستعمار","حركات التحرر وتصفية الاستعمار"],
-        ["The Non-Aligned Movement","حركة عدم الانحياز","حركة عدم الانحياز"],
-        ["Development challenges in the Third World","مشكلات التنمية في العالم الثالث","مشكلات التنمية في العالم الثالث"]
+      C("his-thirdworld",["The Third World and decolonisation","Le tiers-monde et la décolonisation","العالم الثالث وتصفية الاستعمار"],"",[
+        ["Decolonisation movements","Les mouvements de libération et la décolonisation","حركات التحرر وتصفية الاستعمار"],
+        ["The Non-Aligned Movement","Le mouvement des non-alignés","حركة عدم الانحياز"],
+        ["Development challenges in the Third World","Les problèmes du développement dans le tiers-monde","مشكلات التنمية في العالم الثالث"]
       ])
     ]),
     S("geography",["Geography","Géographie","الجغرافيا"],"GEO",[
-      C("geo-global",["The global economy","الاقتصاد العالمي","الاقتصاد العالمي"],"",[
-        ["Indicators of development and underdevelopment","مؤشرات التقدم والتخلف","مؤشرات التقدم والتخلف"],
-        ["Global trade and economic flows","التجارة العالمية والتدفقات الاقتصادية","التجارة العالمية والتدفقات الاقتصادية"],
-        ["Strategic energy and raw materials","الطاقة والمواد الأولية الاستراتيجية","الطاقة والمواد الأولية الاستراتيجية"]
+      C("geo-global",["The global economy","L’économie mondiale","الاقتصاد العالمي"],"",[
+        ["Indicators of development and underdevelopment","Les indicateurs de développement et de sous-développement","مؤشرات التقدم والتخلف"],
+        ["Global trade and economic flows","Le commerce mondial et les flux économiques","التجارة العالمية والتدفقات الاقتصادية"],
+        ["Strategic energy and raw materials","L’énergie et les matières premières stratégiques","الطاقة والمواد الأولية الاستراتيجية"]
       ]),
-      C("geo-power",["Major economic powers","القوى الاقتصادية الكبرى","القوى الاقتصادية الكبرى"],"",[
-        ["The United States: factors of power and regions","الولايات المتحدة: عوامل القوة والأقاليم الاقتصادية","الولايات المتحدة: عوامل القوة والأقاليم الاقتصادية"],
-        ["The European Union: integration, strengths and limits","الاتحاد الأوروبي: الاندماج وعوامل القوة والحدود","الاتحاد الأوروبي: الاندماج وعوامل القوة والحدود"],
-        ["East and Southeast Asia: Japan, China and the Asian tigers","شرق وجنوب شرق آسيا: اليابان والصين والنمور الآسيوية","شرق وجنوب شرق آسيا: اليابان والصين والنمور الآسيوية"]
+      C("geo-power",["Major economic powers","Les grandes puissances économiques","القوى الاقتصادية الكبرى"],"",[
+        ["The United States: factors of power and regions","Les États-Unis : facteurs de puissance et régions économiques","الولايات المتحدة: عوامل القوة والأقاليم الاقتصادية"],
+        ["The European Union: integration, strengths and limits","L’Union européenne : intégration, atouts et limites","الاتحاد الأوروبي: الاندماج وعوامل القوة والحدود"],
+        ["East and Southeast Asia: Japan, China and the Asian tigers","L’Asie orientale et du Sud-Est : Japon, Chine et dragons asiatiques","شرق وجنوب شرق آسيا: اليابان والصين والنمور الآسيوية"]
       ]),
-      C("geo-south",["Development in the Global South","التنمية في دول الجنوب","التنمية في دول الجنوب"],"",[
-        ["Development paths and structural challenges","مسارات التنمية والتحديات الهيكلية","مسارات التنمية والتحديات الهيكلية"],
-        ["India: population and development","الهند: السكان والتنمية","الهند: السكان والتنمية"],
-        ["Brazil: population and development","البرازيل: السكان والتنمية","البرازيل: السكان والتنمية"]
+      C("geo-south",["Development in the Global South","Le développement dans les pays du Sud","التنمية في دول الجنوب"],"",[
+        ["Development paths and structural challenges","Les trajectoires de développement et les défis structurels","مسارات التنمية والتحديات الهيكلية"],
+        ["India: population and development","L’Inde : population et développement","الهند: السكان والتنمية"],
+        ["Brazil: population and development","Le Brésil : population et développement","البرازيل: السكان والتنمية"]
       ]),
-      C("geo-algeria",["Algeria in the world economy","الجزائر في الاقتصاد العالمي","الجزائر في الاقتصاد العالمي"],"",[
-        ["Algerian economy and external trade","الاقتصاد الجزائري والتجارة الخارجية","الاقتصاد الجزائري والتجارة الخارجية"],
-        ["Trade balance and economic diversification","الميزان التجاري والتنويع الاقتصادي","الميزان التجاري والتنويع الاقتصادي"],
-        ["Algeria in the Mediterranean region","الجزائر في حوض البحر الأبيض المتوسط","الجزائر في حوض البحر الأبيض المتوسط"]
+      C("geo-algeria",["Algeria in the world economy","L’Algérie dans l’économie mondiale","الجزائر في الاقتصاد العالمي"],"",[
+        ["Algerian economy and external trade","L’économie algérienne et le commerce extérieur","الاقتصاد الجزائري والتجارة الخارجية"],
+        ["Trade balance and economic diversification","La balance commerciale et la diversification économique","الميزان التجاري والتنويع الاقتصادي"],
+        ["Algeria in the Mediterranean region","L’Algérie dans le bassin méditerranéen","الجزائر في حوض البحر الأبيض المتوسط"]
       ])
     ]),
     S("philosophy",["Philosophy","Philosophie","الفلسفة"],"PHI",[
       C("phi-problem",["Philosophical thinking and the problem","La pensée philosophique et la problématique","التفكير الفلسفي والإشكالية"],"",[
-        ["From a situation-problem to a philosophical question","من الوضعية المشكلة إلى الإشكال الفلسفي","من الوضعية المشكلة إلى الإشكال الفلسفي"],
-        ["Opinion, critical thinking and argumentation","الرأي والتفكير النقدي والحجاج","الرأي والتفكير النقدي والحجاج"],
-        ["Building a problem statement","بناء الإشكالية","بناء الإشكالية"]
+        ["From a situation-problem to a philosophical question","De la situation-problème à la problématique philosophique","من الوضعية المشكلة إلى الإشكال الفلسفي"],
+        ["Opinion, critical thinking and argumentation","L’opinion, la pensée critique et l’argumentation","الرأي والتفكير النقدي والحجاج"],
+        ["Building a problem statement","La construction d’une problématique","بناء الإشكالية"]
       ]),
-      C("phi-doctrines",["Philosophical doctrines","المذاهب الفلسفية","المذاهب الفلسفية"],"",[
-        ["Pragmatism","البراغماتية","البراغماتية"],
-        ["Existentialism","الوجودية","الوجودية"],
-        ["Comparing philosophical positions","مقارنة المواقف الفلسفية","مقارنة المواقف الفلسفية"]
+      C("phi-doctrines",["Philosophical doctrines","Les doctrines philosophiques","المذاهب الفلسفية"],"",[
+        ["Pragmatism","Le pragmatisme","البراغماتية"],
+        ["Existentialism","L’existentialisme","الوجودية"],
+        ["Comparing philosophical positions","La comparaison des positions philosophiques","مقارنة المواقف الفلسفية"]
       ]),
-      C("phi-sciences",["Philosophy of mathematics and experimental sciences","فلسفة الرياضيات والعلوم التجريبية","فلسفة الرياضيات والعلوم التجريبية"],"",[
-        ["Origin and certainty of mathematical concepts","أصل المفاهيم الرياضية واليقين الرياضي","أصل المفاهيم الرياضية واليقين الرياضي"],
-        ["Observation, hypothesis, experiment and scientific law","الملاحظة والفرضية والتجربة والقانون العلمي","الملاحظة والفرضية والتجربة والقانون العلمي"],
-        ["Reason, experience and scientific knowledge","العقل والتجربة والمعرفة العلمية","العقل والتجربة والمعرفة العلمية"]
+      C("phi-sciences",["Philosophy of mathematics and experimental sciences","La philosophie des mathématiques et des sciences expérimentales","فلسفة الرياضيات والعلوم التجريبية"],"",[
+        ["Origin and certainty of mathematical concepts","L’origine des concepts mathématiques et la certitude mathématique","أصل المفاهيم الرياضية واليقين الرياضي"],
+        ["Observation, hypothesis, experiment and scientific law","L’observation, l’hypothèse, l’expérimentation et la loi scientifique","الملاحظة والفرضية والتجربة والقانون العلمي"],
+        ["Reason, experience and scientific knowledge","La raison, l’expérience et la connaissance scientifique","العقل والتجربة والمعرفة العلمية"]
       ]),
-      C("phi-human",["Philosophy of the human sciences","فلسفة العلوم الإنسانية","فلسفة العلوم الإنسانية"],"",[
-        ["Specificity of human phenomena","خصوصية الظاهرة الإنسانية","خصوصية الظاهرة الإنسانية"],
-        ["Methods of history, sociology and psychology","مناهج التاريخ وعلم الاجتماع وعلم النفس","مناهج التاريخ وعلم الاجتماع وعلم النفس"],
-        ["Objectivity and limits of human sciences","الموضوعية وحدود العلوم الإنسانية","الموضوعية وحدود العلوم الإنسانية"]
+      C("phi-human",["Philosophy of the human sciences","La philosophie des sciences humaines","فلسفة العلوم الإنسانية"],"",[
+        ["Specificity of human phenomena","La spécificité du phénomène humain","خصوصية الظاهرة الإنسانية"],
+        ["Methods of history, sociology and psychology","Les méthodes de l’histoire, de la sociologie et de la psychologie","مناهج التاريخ وعلم الاجتماع وعلم النفس"],
+        ["Objectivity and limits of human sciences","L’objectivité et les limites des sciences humaines","الموضوعية وحدود العلوم الإنسانية"]
       ])
     ]),
-    S("arabic",["Arabic language and literature","اللغة العربية وآدابها","اللغة العربية وآدابها"],"AR",[
-      C("ar-decline",["Literature of the age of decline","أدب عصر الضعف","أدب عصر الضعف"],"",[
-        ["Historical and literary context","السياق التاريخي والأدبي","السياق التاريخي والأدبي"],
-        ["Didactic poetry, wisdom and advice","الشعر التعليمي والحكمة والنصح","الشعر التعليمي والحكمة والنصح"],
-        ["Scientific prose and argumentative texts","النثر العلمي والنصوص الحجاجية","النثر العلمي والنصوص الحجاجية"]
+    S("arabic",["Arabic language and literature","La langue et la littérature arabes","اللغة العربية وآدابها"],"AR",[
+      C("ar-decline",["Literature of the age of decline","La littérature de l’époque de déclin","أدب عصر الضعف"],"",[
+        ["Historical and literary context","Le contexte historique et littéraire","السياق التاريخي والأدبي"],
+        ["Didactic poetry, wisdom and advice","La poésie didactique, la sagesse et les conseils","الشعر التعليمي والحكمة والنصح"],
+        ["Scientific prose and argumentative texts","La prose scientifique et les textes argumentatifs","النثر العلمي والنصوص الحجاجية"]
       ]),
-      C("ar-revival",["Modern and contemporary Arabic literature","الأدب العربي الحديث والمعاصر","الأدب العربي الحديث والمعاصر"],"",[
-        ["The Mahjar literary movement","أدب المهجر","أدب المهجر"],
-        ["Poetic revival and modern poetry","نهضة الشعر والشعر الحديث","نهضة الشعر والشعر الحديث"],
-        ["Nationalist, revolutionary and committed poetry","الشعر الوطني والثوري والملتزم","الشعر الوطني والثوري والملتزم"]
+      C("ar-revival",["Modern and contemporary Arabic literature","La littérature arabe moderne et contemporaine","الأدب العربي الحديث والمعاصر"],"",[
+        ["The Mahjar literary movement","La littérature du Mahjar","أدب المهجر"],
+        ["Poetic revival and modern poetry","La renaissance poétique et la poésie moderne","نهضة الشعر والشعر الحديث"],
+        ["Nationalist, revolutionary and committed poetry","La poésie nationaliste, révolutionnaire et engagée","الشعر الوطني والثوري والملتزم"]
       ]),
-      C("ar-rhetoric",["Text analysis and rhetoric","تحليل النصوص والبلاغة","تحليل النصوص والبلاغة"],"",[
+      C("ar-rhetoric",["Text analysis and rhetoric","L’analyse des textes et la rhétorique","تحليل النصوص والبلاغة"],"",[
         ["Text types and discourse organisation","أنماط النصوص وبناء الخطاب","أنماط النصوص وبناء الخطاب"],
         ["Figures of speech and rhetorical devices","الصور البيانية والمحسنات البديعية","الصور البيانية والمحسنات البديعية"],
         ["Grammatical and stylistic analysis","التحليل النحوي والأسلوبي","التحليل النحوي والأسلوبي"]
       ]),
-      C("ar-writing",["Written expression","التعبير الكتابي","التعبير الكتابي"],"",[
+      C("ar-writing",["Written expression","L’expression écrite","التعبير الكتابي"],"",[
         ["Summary and synthesis","التلخيص والتركيب","التلخيص والتركيب"],
         ["Essay planning and paragraph structure","تخطيط المقال وبناء الفقرات","تخطيط المقال وبناء الفقرات"],
         ["Argumentative written production","إنتاج نص حجاجي","إنتاج نص حجاجي"]
@@ -369,31 +369,31 @@
       ])
     ]),
     S("islamic",["Islamic education","Éducation islamique","العلوم الإسلامية"],"ISL",[
-      C("isl-faith",["Faith and its impact","العقيدة وأثرها","العقيدة وأثرها"],"",[
-        ["Islamic creed and its impact on the individual and society","العقيدة الإسلامية وأثرها على الفرد والمجتمع","العقيدة الإسلامية وأثرها على الفرد والمجتمع"],
-        ["Qur’anic methods for strengthening faith","وسائل القرآن الكريم في تثبيت العقيدة","وسائل القرآن الكريم في تثبيت العقيدة"],
-        ["Islam and previous divine messages","الإسلام والرسالات السماوية","الإسلام والرسالات السماوية"]
+      C("isl-faith",["Faith and its impact","La foi et ses effets","العقيدة وأثرها"],"",[
+        ["Islamic creed and its impact on the individual and society","La foi islamique et ses effets sur l’individu et la société","العقيدة الإسلامية وأثرها على الفرد والمجتمع"],
+        ["Qur’anic methods for strengthening faith","Les moyens coraniques de renforcer la foi","وسائل القرآن الكريم في تثبيت العقيدة"],
+        ["Islam and previous divine messages","L’islam et les messages divins","الإسلام والرسالات السماوية"]
       ]),
-      C("isl-sharia",["Objectives and sources of Islamic law","مقاصد الشريعة ومصادرها","مقاصد الشريعة ومصادرها"],"",[
-        ["Objectives of Islamic law","مقاصد الشريعة الإسلامية","مقاصد الشريعة الإسلامية"],
-        ["Consensus (ijmaʿ)","الإجماع","الإجماع"],
-        ["Analogy (qiyas) and public interest","القياس والمصالح المرسلة","القياس والمصالح المرسلة"]
+      C("isl-sharia",["Objectives and sources of Islamic law","Les finalités et les sources du droit islamique","مقاصد الشريعة ومصادرها"],"",[
+        ["Objectives of Islamic law","Les finalités de la loi islamique","مقاصد الشريعة الإسلامية"],
+        ["Consensus (ijmaʿ)","Le consensus (ijmâʿ)","الإجماع"],
+        ["Analogy (qiyas) and public interest","L’analogie (qiyâs) et l’intérêt général","القياس والمصالح المرسلة"]
       ]),
-      C("isl-values",["Values and social conduct","القيم والسلوك الاجتماعي","القيم والسلوك الاجتماعي"],"",[
-        ["Values in the Qur’an","القيم في القرآن الكريم","القيم في القرآن الكريم"],
-        ["Mental and physical health in Islam","الصحة النفسية والجسمية في الإسلام","الصحة النفسية والجسمية في الإسلام"],
-        ["Preventing deviance and crime","منهج الإسلام في محاربة الانحراف والجريمة","منهج الإسلام في محاربة الانحراف والجريمة"]
+      C("isl-values",["Values and social conduct","Les valeurs et le comportement social","القيم والسلوك الاجتماعي"],"",[
+        ["Values in the Qur’an","Les valeurs dans le Coran","القيم في القرآن الكريم"],
+        ["Mental and physical health in Islam","La santé mentale et physique en islam","الصحة النفسية والجسمية في الإسلام"],
+        ["Preventing deviance and crime","La méthode de l’islam contre la déviance et la criminalité","منهج الإسلام في محاربة الانحراف والجريمة"]
       ]),
-      C("isl-rights",["Rights, freedom and relationships","الحقوق والحرية والعلاقات","الحقوق والحرية والعلاقات"],"",[
-        ["Equality before the law","المساواة أمام أحكام الشريعة","المساواة أمام أحكام الشريعة"],
-        ["Relations between Muslims and others","العلاقات بين المسلمين وغيرهم","العلاقات بين المسلمين وغيرهم"],
-        ["Personal freedom and others’ rights","الحرية الشخصية وحقوق الآخرين","الحرية الشخصية وحقوق الآخرين"]
+      C("isl-rights",["Rights, freedom and relationships","Les droits, la liberté et les relations sociales","الحقوق والحرية والعلاقات"],"",[
+        ["Equality before the law","L’égalité devant les règles de la loi islamique","المساواة أمام أحكام الشريعة"],
+        ["Relations between Muslims and others","Les relations entre musulmans et non-musulmans","العلاقات بين المسلمين وغيرهم"],
+        ["Personal freedom and others’ rights","La liberté individuelle et les droits d’autrui","الحرية الشخصية وحقوق الآخرين"]
       ]),
-      C("isl-family",["Family and financial transactions","الأسرة والمعاملات المالية","الأسرة والمعاملات المالية"],"",[
-        ["Family law, marriage and care of children","أحكام الأسرة والزواج وكفالة الأطفال","أحكام الأسرة والزواج وكفالة الأطفال"],
-        ["Inheritance and heirs","علم الميراث والورثة","علم الميراث والورثة"],
-        ["Endowment (waqf) and financial transactions","الوقف والمعاملات المالية","الوقف والمعاملات المالية"],
-        ["Usury (riba) and the Farewell Sermon","الربا وخطبة حجة الوداع","الربا وخطبة حجة الوداع"]
+      C("isl-family",["Family and financial transactions","La famille et les transactions financières","الأسرة والمعاملات المالية"],"",[
+        ["Family law, marriage and care of children","Le droit de la famille, le mariage et la prise en charge des enfants","أحكام الأسرة والزواج وكفالة الأطفال"],
+        ["Inheritance and heirs","Les règles de l’héritage et les héritiers","علم الميراث والورثة"],
+        ["Endowment (waqf) and financial transactions","Le waqf et les transactions financières","الوقف والمعاملات المالية"],
+        ["Usury (riba) and the Farewell Sermon","L’usure (ribâ) et le sermon d’adieu","الربا وخطبة حجة الوداع"]
       ])
     ]),
     S("tamazight",["Tamazight","Tamazight","الأمازيغية"],"TAM",[
