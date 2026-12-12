@@ -99,8 +99,8 @@ def main() -> None:
         raise SystemExit("Could not locate the application's translation function.")
 
     # Report the source's UI contract so the Android shell can be kept in sync.
-    actions = sorted(set(re.findall(r'data-act="([^"]+)"', source)))
-    views = sorted(set(re.findall(r'data-view="([^"]+)"', source)))
+    actions = sorted(set(re.findall("data-act=\"([^\"]+)\"", source)))
+    views = sorted(set(re.findall("data-view=\"([^\"]+)\"", source)))
     print("Bundle action identifiers: " + ", ".join(actions))
     print("Bundle view identifiers: " + ", ".join(views))
     for needle in ('addEventListener("click"', 'closest("[data-act]")', 'language-select', 'data-i18n'):
