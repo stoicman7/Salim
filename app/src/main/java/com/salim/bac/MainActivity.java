@@ -6,6 +6,7 @@ import android.os.Bundle;
 import android.view.View;
 import android.view.Window;
 import android.view.WindowManager;
+import android.webkit.JavascriptInterface;
 import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebSettings;
@@ -43,6 +44,8 @@ public final class MainActivity extends Activity {
         webView.setVerticalScrollBarEnabled(false);
         webView.setHorizontalScrollBarEnabled(false);
 
+        webView.addJavascriptInterface(new AppearanceBridge(), "SalimNative");
+
         WebSettings settings = webView.getSettings();
         settings.setJavaScriptEnabled(true);
         settings.setDomStorageEnabled(true);
@@ -70,6 +73,29 @@ public final class MainActivity extends Activity {
 
         setContentView(webView);
         WebView.setWebContentsDebuggingEnabled(false);
+    }
+
+    private final class AppearanceBridge {
+        @JavascriptInterface
+        public void setSystemBars(final String backgroundColor, final boolean useDarkIcons) {
+            runOnUiThread(new Runnable() {
+                @Override
+                public void run() {
+                    try {
+                        int color = Color.parseColor(backgroundColor);
+                        Window window = getWindow();
+                        window.setStatusBarColor(color);
+                        window.setNavigationBarColor(color);
+                        int flags = useDarkIcons
+                                ? View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR | View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR
+                                : 0;
+                        window.getDecorView().setSystemUiVisibility(flags);
+                    } catch (IllegalArgumentException ignored) {
+                        // Ignore invalid colours and keep the current system bar appearance.
+                    }
+                }
+            });
+        }
     }
 
     @Override
