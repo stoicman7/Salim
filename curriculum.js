@@ -185,7 +185,7 @@
       ]),
       C("math-number",["Number theory","Arithmétique","الحسابيات"],"",[
         ["Divisibility and prime factorisation","Divisibilité et décomposition en facteurs premiers","القابلية للقسمة والتحليل إلى عوامل أولية"],
-        ["Congruences","Congruences","الت合同يات"],
+        ["Congruences","Congruences","الموافقات"],
         ["Bézout and Gauss theorems","Théorèmes de Bézout et de Gauss","مبرهنتا بيزو وغوص"]
       ]),
       C("math-prob",["Statistics and probability","Statistiques et probabilités","الإحصاء والاحتمالات"],"",[
@@ -238,7 +238,7 @@
     ]),
     S("history",["History","Histoire","التاريخ"],"HIS",[
       C("his-world",["The world after 1945","Le monde après 1945","العالم بعد 1945"],"",[
-        ["The emergence of the bipolar world","تشكل العالم ثنائي القطبية","تشكل العالم ثنائي القطبية"],
+        ["The emergence of the bipolar world","La formation du monde bipolaire","تشكل العالم ثنائي القطبية"],
         ["The Cold War and international crises","الحرب الباردة والأزمات الدولية","الحرب الباردة والأزمات الدولية"],
         ["Peaceful coexistence, détente and the end of the Cold War","التعايش السلمي والانفراج ونهاية الحرب الباردة","التعايش السلمي والانفراج ونهاية الحرب الباردة"]
       ]),
