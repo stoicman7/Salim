@@ -270,7 +270,10 @@
     var heading = root.querySelector(".page-heading");
     if (heading) {
       var sub = heading.querySelector(".page-subtitle");
-      if (sub) sub.textContent = language()==="fr" ? "Un planning léger. Choisis une journée, puis concentre-toi sur les tâches prévues." : language()==="ar" ? "مخطط بسيط. اختر يوما وركز على المهام المحددة." : "A lighter plan. Pick a day, then focus on the tasks ahead.";
+      if (sub) {
+        var plannerSubtitle = language()==="fr" ? "Un planning léger. Choisis une journée, puis concentre-toi sur les tâches prévues." : language()==="ar" ? "مخطط بسيط. اختر يوما وركز على المهام المحددة." : "A lighter plan. Pick a day, then focus on the tasks ahead.";
+        if (sub.textContent !== plannerSubtitle) sub.textContent = plannerSubtitle;
+      }
     }
   }
   function observe() {
