@@ -11,8 +11,8 @@ import shutil
 
 ROOT = Path(__file__).resolve().parents[1]
 PARTS = [ROOT / f"app.part{i}" for i in range(1, 7)]
-EXPECTED_LENGTH = 17412
-EXPECTED_FNV1A = 0x55591679
+EXPECTED_LENGTH = 21924
+EXPECTED_FNV1A = 0x46fd232d
 
 
 def fnv1a(text: str) -> int:

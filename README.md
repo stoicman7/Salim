@@ -1,27 +1,29 @@
 # Salim — BAC Génie Civil Companion
 
-An installable Android APK for the Algerian Baccalaureate, designed around the **Génie Civil** stream. The Android app bundles its complete study interface locally and works without an account or an internet connection.
+An installable Android APK for the Algerian Baccalaureate, designed around the **Génie Civil** stream. The complete study interface is bundled locally in the APK and works offline without an account.
 
 ## Android compatibility
 
 - Minimum Android version: **Android 8.1 (API 27)**.
-- Android application ID: `com.salim.bac.debug` for the current debug build.
+- Current test-build application ID: `com.salim.bac.debug`.
 - Built with Java 17, Android Gradle Plugin 8.6.1 and Gradle 8.7.
-- The interface and all app logic are packaged inside the APK; it does not depend on GitHub Pages or a live website.
+- The interface and app logic are packaged in the APK; no hosted website is required.
 
-## Included in v1
+## Study tools
 
 - **Three interface languages:** Arabic (right-to-left), French and English.
-- **Daily dashboard:** tasks due, completion ring, focused time and a daily thought.
-- **Planner:** choose dates, organize tasks and see unfinished earlier tasks.
+- **Daily dashboard:** today's tasks, saved focus time, task completion and an attributed historical quotation.
+- **Planner:** daily, weekly and monthly views, with date navigation and day-level task counts.
+- **Progress:** matching daily, weekly and monthly summaries; focus duration, active study days, daily average, completed/planned tasks, strongest day, activity bars/calendar and subject/chapter breakdowns.
+- **Work rhythm:** a weekly total and active-day count, plus daily activity bars. Progress is based on sessions actually recorded; the app does not invent study time when the log is empty.
+- **Four selectable themes:** Crimson, Ocean, Forest and Violet. The choice is saved locally.
 - **Task management:** subject, chapter, Learn / Recall / Practice / Review type, priority, target date and estimated duration.
-- **Spaced revision:** completing a Learn task can create reviews at +1, +3, +7, +14 and +30 days. This can be disabled in Settings.
+- **Spaced revision:** completing a Learn task can schedule reviews at +1, +3, +7, +14 and +30 days. This can be disabled in Settings.
 - **Focus timer:** 25, 50, 60 and 90-minute countdowns, a five-minute break, stopwatch, pause/resume and linked study tasks.
-- **Progress:** focused time, completed tasks, study streak, weekly activity, time by subject and chapter mastery.
 - **Chapter tracking:** Understand, Recall, Practice and Exam Ready stages.
-- **Mistake notebook:** record the mistake and the correction.
-- **BAC countdown**, daily thoughts, JSON backup and restore.
-- **Local-first storage:** study data is stored locally by Android WebView on that device.
+- **Mistake notebook:** record a mistake and its correction.
+- **BAC countdown**, JSON backup and restore.
+- **Local-first storage:** study data is stored on the device by Android WebView.
 
 ## Build the APK with GitHub Actions
 
@@ -33,7 +35,7 @@ Every push to `feature/bac-tracker-v1` runs `.github/workflows/android-apk.yml`.
 4. Download the artifact named **Salim-BAC-Genie-Civil-APK**.
 5. Extract the ZIP and install `app-debug.apk` on the Android phone.
 
-The debug APK is signed with Android's standard debug key so it can be installed directly for testing. It is not a Play Store release.
+The debug APK is signed with Android's standard debug key for direct testing. It is not a Play Store release.
 
 ## Build locally
 
@@ -46,13 +48,15 @@ gradle assembleDebug
 
 Output: `app/build/outputs/apk/debug/app-debug.apk`.
 
+The asset assembler verifies the encoded bundle length and checksum before writing the local WebView assets. Keep the six `app.partN` segments and integrity values in the assembler in sync when updating the app bundle.
+
 ## Data and privacy
 
-Tasks, sessions, chapters, mistakes and settings are stored locally by Android WebView on that device. Use **Settings → Export backup** regularly. To move to another device, export the JSON file and import it there. There is no cloud synchronization in v1.
+Tasks, focus sessions, chapters, mistakes, planner selections and preferences are stored locally by Android WebView on that device. Use **Settings → Export backup** regularly. Export the JSON file before changing phones and import it on the new device. There is no cloud synchronization.
 
-## Important first-release notes
+## First-release notes
 
 - The exam date must be set by the student; the countdown is not pre-filled with an unverified date.
-- Chapter lists are student-configurable and should be populated against the current official programme for his exact session.
-- Study time is shown separately from task completion and chapter mastery. Time alone is not presented as proof of learning.
-- Test on the target Android phone and confirm backup/restore before relying on it for the full school year.
+- Chapter lists are student-configurable and should be populated against the official programme for the student's exact exam session.
+- Focus time, completed tasks and chapter mastery are separate indicators; time alone is not presented as proof of learning.
+- The interface has been checked with browser-based layout tests and the APK build pipeline. It still needs a real-device installation test on the target phone.
