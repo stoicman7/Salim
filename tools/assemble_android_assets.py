@@ -33,7 +33,7 @@ def main() -> None:
 
     compressed = base64.b64decode(encoded, validate=True)
     source = zlib.decompress(compressed).decode("utf-8")
-    if fnv1a(source) != EXPECTED_FNV1A:
+    if fnv1a(encoded) != EXPECTED_FNV1A:
         raise SystemExit("The decoded application bundle failed its integrity check.")
 
     destination = ROOT / "app" / "src" / "main" / "assets" / "www"
