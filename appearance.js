@@ -61,6 +61,7 @@
   }
   var prefs = load();
   var media = null;
+  var mediaListenerAdded = false;
   var overlay = null;
 
   function language() {
@@ -107,6 +108,12 @@
     if (prefs.mode === "system") {
       try {
         if (!media && window.matchMedia) media = window.matchMedia("(prefers-color-scheme: light)");
+        if (media && !mediaListenerAdded) {
+          var onSystemChange = function () { if (prefs.mode === "system") apply(); };
+          if (media.addEventListener) media.addEventListener("change", onSystemChange);
+          else if (media.addListener) media.addListener(onSystemChange);
+          mediaListenerAdded = true;
+        }
         dark = !(media && media.matches);
       } catch (e) { dark = true; }
     }
@@ -247,7 +254,10 @@
       }
       if (head) {
         var title = head.querySelector(".panel-title");
-        if (title) title.textContent = language()==="fr" ? "Tâches du jour" : language()==="ar" ? "مهام اليوم" : "Tasks for this day";
+        if (title) {
+          var taskHeading = language()==="fr" ? "Tâches du jour" : language()==="ar" ? "مهام اليوم" : "Tasks for this day";
+          if (title.textContent !== taskHeading) title.textContent = taskHeading;
+        }
       }
     }
     var mode = toolbar.querySelector(".plan-tab.active");
@@ -278,8 +288,6 @@
     apply();
     var langSelect = document.getElementById("language-select");
     if (langSelect) langSelect.addEventListener("change", refreshLabels);
-    if (media && media.addEventListener) media.addEventListener("change", function () { if (prefs.mode === "system") apply(); });
-    else if (media && media.addListener) media.addListener(function () { if (prefs.mode === "system") apply(); });
     var root = document.getElementById("view-root");
     if (root && window.MutationObserver) {
       var observer = new MutationObserver(function () { syncPlanner(); });
