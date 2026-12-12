@@ -94,19 +94,19 @@ def main() -> None:
     });
     """
     if "const tr=k=>" in source:
-        source = source.replace("const tr=k=>", shell_translations + "\\nconst tr=k=>", 1)
+        source = source.replace("const tr=k=>", shell_translations + "\nconst tr=k=>", 1)
     else:
         raise SystemExit("Could not locate the application's translation function.")
 
     # Report the source's UI contract so the Android shell can be kept in sync.
-    actions = sorted(set(re.findall(r'data-act=["\\']([^"\\']+)', source)))
-    views = sorted(set(re.findall(r'data-view=["\\']([^"\\']+)', source)))
+    actions = sorted(set(re.findall(r'data-act="([^"]+)"', source)))
+    views = sorted(set(re.findall(r'data-view="([^"]+)"', source)))
     print("Bundle action identifiers: " + ", ".join(actions))
     print("Bundle view identifiers: " + ", ".join(views))
     for needle in ('addEventListener("click"', 'closest("[data-act]")', 'language-select', 'data-i18n'):
         at = source.find(needle)
         if at >= 0:
-            print("Bundle contract " + needle + ": " + source[max(0, at - 120):at + 700].replace("\\n", " "))
+            print("Bundle contract " + needle + ": " + source[max(0, at - 120):at + 700].replace("\n", " "))
 
     destination = ROOT / "app" / "src" / "main" / "assets" / "www"
     destination.mkdir(parents=True, exist_ok=True)
