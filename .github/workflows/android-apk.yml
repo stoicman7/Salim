@@ -36,6 +36,7 @@ jobs:
         run: |
           python3 tools/assemble_android_assets.py
           node --check app/src/main/assets/www/app.js
+          node --check app/src/main/assets/www/curriculum.js
 
       - name: Build debug APK
         run: gradle --no-daemon assembleDebug
