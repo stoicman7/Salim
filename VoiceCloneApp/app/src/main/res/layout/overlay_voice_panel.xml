@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal">
+
+    <ImageButton
+        android:id="@+id/btnBubble"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="#6C5CE7"
+        android:contentDescription="Voice Control"
+        android:src="@android:drawable/ic_btn_speak_now"
+        android:tint="#FFFFFF" />
+
+    <LinearLayout
+        android:id="@+id/panelControls"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="6dp"
+        android:background="#EE1E212B"
+        android:orientation="vertical"
+        android:padding="8dp"
+        android:visibility="gone">
+
+        <Button
+            android:id="@+id/btnOverlayNormal"
+            android:layout_width="130dp"
+            android:layout_height="36dp"
+            android:text="Normal"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnOverlayMale"
+            android:layout_width="130dp"
+            android:layout_height="36dp"
+            android:text="Deep Male"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnOverlayFemale"
+            android:layout_width="130dp"
+            android:layout_height="36dp"
+            android:text="Female"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnOverlayRobot"
+            android:layout_width="130dp"
+            android:layout_height="36dp"
+            android:text="Robot"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnOverlayClose"
+            android:layout_width="130dp"
+            android:layout_height="36dp"
+            android:text="Close"
+            android:textSize="12sp" />
+    </LinearLayout>
+</LinearLayout>

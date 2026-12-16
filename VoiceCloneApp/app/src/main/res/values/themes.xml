@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.VoiceClone" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#6C5CE7</item>
+        <item name="colorPrimaryVariant">#5649C0</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#00CEC9</item>
+        <item name="android:windowBackground">#12141A</item>
+    </style>
+</resources>

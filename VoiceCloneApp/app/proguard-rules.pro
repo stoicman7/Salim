@@ -1,0 +1,2 @@
+-keep class com.voiceclone.virtual.** { *; }
+-keep class com.voiceclone.audio.NativeVoiceEngine { *; }
